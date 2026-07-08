@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Birthday Surprise</title>
+    <style>
+        body{
+            text-align:center;
+            font-family:Arial, sans-serif;
+            background:#ffe6f2;
+            padding:30px;
+        }
+
+        h1{
+            color:#ff1493;
+        }
+
+        button{
+            padding:12px 25px;
+            font-size:18px;
+            border:none;
+            border-radius:10px;
+            background:#ff1493;
+            color:white;
+            cursor:pointer;
+        }
+
+        #gallery{
+            display:none;
+            margin-top:20px;
+        }
+
+        img{
+            width:250px;
+            margin:10px;
+            border-radius:15px;
+            box-shadow:0 0 10px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🎂 Happy Birthday! 🎉</h1>
+
+    <button onclick="showPictures()">Click for a Surprise!</button>
+
+    <div id="gallery">
+        <img src="photo1.jpg" alt="Photo 1">
+        <img src="photo2.jpg" alt="Photo 2">
+        <img src="photo3.jpg" alt="Photo 3">
+        <img src="photo4.jpg" alt="Photo 4">
+    </div>
+
+    <script>
+        function showPictures() {
+            document.getElementById("gallery").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
